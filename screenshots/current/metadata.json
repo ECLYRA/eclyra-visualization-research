@@ -1,0 +1,32 @@
+{
+  "folder": "screenshots/current",
+  "images": [
+    {
+      "file": "pro-campaign-findings-light-390-v9.png",
+      "product": "Eclyra Pro (Angular client)",
+      "commit": "03b8fc10",
+      "version": "v9",
+      "date": "2026-11-20",
+      "state": "Final production state (PR #62, merge d6bfc0d9): theme catch-all no longer erases header-card edge",
+      "commit_status": "VERIFIED (release decision: final captures)",
+      "viewport": "390x844",
+      "theme": "light",
+      "data_source": "synthetic demo data (renamed copy of a lab campaign against DVGA, a deliberately vulnerable public app, plus synthetic treatment/profile overlays labelled SYNTHETIC DEMO DATA); IPs tokenised",
+      "description": "final/campaign-findings",
+      "status": "real",
+      "capture": "Playwright full-page screenshot of the real UI against a local read-only API on a data copy",
+      "source_set": "final",
+      "crop": "cropped to the first 1700 px of a 7168 px full-page capture",
+      "compression": "256-colour palette PNG (Pillow median-cut, no dither)",
+      "pixels": "390x1700",
+      "repository": "Eclyra Pro, internal (private); commit = short SHA",
+      "data_source_short": "synthetic",
+      "privacy_check": "visually checked 2026-11-20: no real IP, hostname of a client, e-mail, secret or client data; visible lab container name 'lyra-community-port-dvga' and tokenised IP_PRIVATE_001/URL_001 only"
+    }
+  ],
+  "schema": {
+    "file": "product-feature-theme-viewport-version.png",
+    "status": "real | mock-up",
+    "version": "see screenshots/README.md"
+  }
+}

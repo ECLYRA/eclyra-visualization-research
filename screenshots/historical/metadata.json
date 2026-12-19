@@ -1,0 +1,9 @@
+{
+  "folder": "screenshots/historical",
+  "images": [],
+  "schema": {
+    "file": "product-feature-theme-viewport-version.png",
+    "status": "real | mock-up",
+    "version": "see screenshots/README.md"
+  }
+}
